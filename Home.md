@@ -5,7 +5,7 @@ The KegNet client consists of a small, cheap, internet connected computer attach
 ## Hardware ##
 
 * [Raspberry Pi Model B](http://downloads.element14.com/raspberryPi1.html?COM=raspi-group) - $35 from Newark Element 14
-* [KegNet Raspberry Pi Adapter Daughter Board] - (Custom designed)
+* KegNet Raspberry Pi Adapter Daughter Board - (Custom designed)
 * [SF 800 Low Pressure Flow Meter](http://www.swissflow.com/sf800.html) - $60 + $20 S&H from Swissflow
 * [Waterproof Digital Temperature Sensor](http://adafruit.com/products/381) $10 from Adafruit
 * [Minimum 4G class 10 SD Card](http://amzn.com/B003VNKNEG) - $8 - $10 from Amazon
