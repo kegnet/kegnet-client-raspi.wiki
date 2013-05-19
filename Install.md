@@ -48,8 +48,8 @@ git clone https://github.com/kegnet/kegnet-client.git /usr/share/kegnet-client
 cd /usr/share/kegnet-client
 ./make-flowd
 
-# install pourd service to startup on boot
-ln -s /usr/share/kegnet-client/service/pourd.service /etc/systemd/system/multi-user.target.wants/
+# install kegnet-client service to startup on boot
+ln -s /usr/share/kegnet-client/service/kegnet.service /etc/systemd/system/multi-user.target.wants/
 
 # install flowd service to startup on boot - this creates a daemon for pins 0 and 3, although they will
 # only startup if a config file for the pin exists in /usr/local/share/kegnet/conf
@@ -66,7 +66,7 @@ reboot
 # make sure the system clock is correct
 date
 
-# check logs for "pourd" and "flowd"
+# check logs for "kegnet" and "flowd"
 # verify ping is retrieving a temperature from the probe
 # test the flow meter
 tail -f /var/log/user.log
