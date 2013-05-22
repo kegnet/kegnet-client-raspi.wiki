@@ -49,7 +49,7 @@ cd /usr/share/kegnet-client
 ./make-flowd
 
 # install kegnet-client service to startup on boot
-ln -s /usr/share/kegnet-client/service/kegnet.service /etc/systemd/system/multi-user.target.wants/
+ln -s /usr/share/kegnet-client/service/kegnet-client.service /etc/systemd/system/multi-user.target.wants/
 
 # install flowd service to startup on boot - this creates a daemon for pins 0 and 3, although they will
 # only startup if a config file for the pin exists in /usr/local/share/kegnet/conf
