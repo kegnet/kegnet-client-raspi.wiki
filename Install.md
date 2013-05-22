@@ -36,7 +36,7 @@ echo 'systemctl restart openntpd&' > /etc/wicd/scripts/postconnect/openntpd
 chmod u+x /etc/wicd/scripts/postconnect/openntpd
 
 # install the following python libraries
-pip2 install M2Crypto requests pyinotify
+pip2 install pyinotify virtualenv requests xively-python 
 
 # download and build WiringPi
 git clone git://git.drogon.net/wiringPi /usr/src/wiringPi
