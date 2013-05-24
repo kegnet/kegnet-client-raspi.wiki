@@ -1,4 +1,4 @@
-[Raspberry Pi Software Install](wiki/Install) | [Pourd Software](wiki/pourd) | [KegNet Client Software](wiki/kegnet-client) | [Raspi Adapter Daughter Board Hardware](raspi-adapter) | [GPIO Pin Assignment](wiki/GPIO)
+[Raspberry Pi Software Install](Install) | [Pourd Software](pourd) | [KegNet Client Software](kegnet-client) | [Raspi Adapter Daughter Board Hardware](raspi-adapter) | [GPIO Pin Assignment](GPIO)
 ***
 # Overview of the KegNet Client #
 
