@@ -1,4 +1,4 @@
-[Home](Home) | [Install](Install) | [pourd](pourd) | [kegnet-client](kegnet-client) | [GPIO Pin Assignment](GPIO)
+[Home](wiki) | [Install](Install) | [pourd](pourd) | [kegnet-client](kegnet-client) | [GPIO Pin Assignment](GPIO)
 ***
 # Overview of the KegNet Client #
 
