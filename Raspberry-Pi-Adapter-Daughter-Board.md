@@ -20,30 +20,6 @@ The current version is R2, which includes ports for 1 temperature sensor and 2 f
 * R2 uses only 3.3V power, R1 used both 3.3V and 5V
 ** The SF800 flow meter wants 5V but appears to operate OK on 3.3V.)
 
-<pre>
-ExpressPCB
-PO Box 22956
-Santa Barbara, CA 93121-2956
-support@expresspcb.com
- 
-Date:   3/11/2013 1:15:04 PM (PST)
-Order:  FFMK-6292-T
-Type:   Standard Service
-Order:  4 printed circuit boards and shipping       83.06
-</pre>
-
-<pre>
-ExpressPCB
-PO Box 22956
-Santa Barbara, CA 93121-2956
-support@expresspcb.com
-
-Date:   3/19/2013 11:15:06 AM (PST)
-Order:  CNPJ-6300-P
-Type:   Standard Service
-Order:  10 printed circuit boards and shipping       $101.79
-</pre>
-
 ## Hardware ##
 * The board connects to the Raspi's 26-pin GPIO header
 * There are 3 3.5mm audio jacks used for both temperature and flow meter connections
@@ -52,3 +28,29 @@ Order:  10 printed circuit boards and shipping       $101.79
 * The LED requires a 165 ohm resistor
 * There is also 0.1uF capacitor
 * Components were sourced from [Digikey](http://www.digikey.com/) and [Newark](http://www.newark.com/)
+
+## Manufacturing
+
+* ExpressPCB, but we'll need a lower-cost vendor in the future
+
+<pre>
+ExpressPCB
+PO Box 22956
+Santa Barbara, CA 93121-2956
+support@expresspcb.com
+</pre>
+ 
+<pre>
+Date:   3/11/2013 1:15:04 PM (PST)
+Order:  FFMK-6292-T
+Type:   Standard Service
+Order:  4 printed circuit boards and shipping       83.06
+</pre>
+
+<pre>
+Date:   3/19/2013 11:15:06 AM (PST)
+Order:  CNPJ-6300-P
+Type:   Standard Service
+Order:  10 printed circuit boards and shipping       $101.79
+</pre>
+
