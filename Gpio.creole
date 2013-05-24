@@ -30,4 +30,4 @@
 *** Update: SwissFlow stated SF800 should get 5V
 * This table is a combination of information from the following sources
 ** [[http://elinux.org/RPi_Low-level_peripherals]]
-** [[http://wiringpi.com/pins/]]normal (memdisk)/wubildr.cfg
+** [[http://wiringpi.com/pins/]]
