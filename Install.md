@@ -1,5 +1,3 @@
-[Home](/kegnet/kegnet-client/wiki) | [Install](Install) | [pourd](pourd) | [kegnet-client](kegnet-client) | [GPIO Pin Assignment](GPIO)
-***
 # KegNet Install Instructions
 
 This will change once we have a make/make install script.
