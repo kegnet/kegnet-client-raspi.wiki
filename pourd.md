@@ -1,5 +1,3 @@
-[Home](/kegnet/kegnet-client/wiki) | [Install](Install) | [pourd](pourd) | [kegnet-client](kegnet-client) | [GPIO Pin Assignment](GPIO)
-***
 # pourd #
 
 pourd is the KegNet client pour monitoring daemon
