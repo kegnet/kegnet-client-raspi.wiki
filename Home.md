@@ -31,7 +31,7 @@ The KegNet client consists of a small, cheap, internet connected computer attach
 
 ## Custom Software Components (This repository) ##
 
-* [pourd](pourd) - The pour daemon, captures beer pours using the flow sensor
-* [kegnet-client](kegnet-client) - The KegNet client daemon - transmits temperature and pours to the KegNet servers
+* [pourd](wiki/pourd) - The pour daemon, captures beer pours using the flow sensor
+* [kegnet-client](wiki/kegnet-client) - The KegNet client daemon - transmits temperature and pours to the KegNet servers
 
 Client software should be simple, efficient, minimalistic, and rely on operating system provided facilities as much as possible.
