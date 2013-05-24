@@ -15,7 +15,7 @@ The KegNet client consists of a small, cheap, internet connected computer attach
 * [Minimum 4G class 10 SD Card](http://amzn.com/B003VNKNEG) - $8 to $10 from Amazon
 * [USB Wall Charger](http://www.monoprice.com/products/product.asp?c_id=108&cp_id=10851&cs_id=1085101&p_id=8857&seq=1&format=2) - $6 from Monoprice
 * [Micro USB Cable](http://www.monoprice.com/products/product.asp?c_id=103&cp_id=10303&cs_id=1030307&p_id=4868&seq=1&format=2) - $1 from Monoprice
-$ [3.5mm Extension Cables](http://www.monoprice.com/products/product.asp?c_id=102&cp_id=10218&cs_id=1021808&p_id=648&seq=1&format=2) - $1 from Monoprice
+* [3.5mm Extension Cables](http://www.monoprice.com/products/product.asp?c_id=102&cp_id=10218&cs_id=1021808&p_id=648&seq=1&format=2) - $1 from Monoprice
 
 #### Optional Hardware ####
 
