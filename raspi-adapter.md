@@ -8,6 +8,7 @@ The current version is R2, which includes ports for 1 temperature sensor and 2 f
 
 * [PCB assembled and unassembled](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-board-r2.jpg)
 * [Circuit diagram](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-r2.sch.png)
+* [With Raspi and cables](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-r2-assembled.jpg)
 
 ## Design ##
 
@@ -53,4 +54,3 @@ Order:  CNPJ-6300-P
 Type:   Standard Service
 Order:  10 printed circuit boards and shipping       $101.79
 </pre>
-
