@@ -1,3 +1,5 @@
+[Home](Home) | [Install](Install) | [pourd](pourd) | [kegnet-client](kegnet-client) | [GPIO](GPIO Pin Assignments)
+
 # Overview of the KegNet Client #
 
 The KegNet client consists of a small, cheap, internet connected computer attached to a liquid flow meter and a temperature sensor.  This allows it to constantly track beer consumption and refrigerator temperature, which is then transmitted to the central KegNet servers for processing and display.
@@ -21,7 +23,7 @@ The KegNet client consists of a small, cheap, internet connected computer attach
 
 ## Custom Software Components (This repository) ##
 
-* [flowd](flowd) - The flow daemon, captures beer pours using the flow sensor
+* [pourd](pourd) - The pour daemon, captures beer pours using the flow sensor
 * [kegnet-client](kegnet-client) - The KegNet client daemon - transmits temperature and pours to the KegNet servers
 
 Client software should be simple, efficient, minimalistic, and rely on operating system provided facilities as much as possible.
