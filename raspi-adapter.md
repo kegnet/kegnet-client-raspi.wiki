@@ -13,7 +13,7 @@ The current version is R2, which includes ports for 1 temperature sensor and 2 f
 
 * The PCB was designed using [ExpressPCB's](http://www.expresspcb.com/) free software on Windows
 * [ExpressPCB Schematic](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-r2.sch)
-* [ExpressPCB Drawing](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-r2.pcb) (links to schematic)
+* [ExpressPCB Drawing](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-r2.pcb) (linked to schematic)
 * There is a hole aligned specially with a hole in the Raspi to allow for a supporting brace
 * The board is specially designed as slim and low as possible to fit in most existing Raspi cases
 * Most components are mounted on the bottom of the board to reduce height
