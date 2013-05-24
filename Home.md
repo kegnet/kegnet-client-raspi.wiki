@@ -1,4 +1,4 @@
-[Install](wiki/Install) | [pourd](wiki/pourd) | [kegnet-client](wiki/kegnet-client) | [GPIO Pin Assignment](wiki/GPIO)
+[Install](wiki/Install) | [pourd](wiki/pourd) | [kegnet-client](wiki/kegnet-client) | [Raspi Adapter Daughter Board](raspi-adapter) | [GPIO Pin Assignment](wiki/GPIO)
 ***
 # Overview of the KegNet Client #
 
