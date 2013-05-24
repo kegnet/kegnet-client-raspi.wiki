@@ -1,5 +1,3 @@
-[Home](/kegnet/kegnet-client/wiki) | [Install](Install) | [pourd](pourd) | [kegnet-client](kegnet-client) | [GPIO Pin Assignment](GPIO)
-***
 # kegnet-client
 
 kegnet-client is the KegNet client temperature and pour transmitter daemon.  The current kegnet-client uses [Xively](https://xively.com).  The older version signs the data and transmits to a custom REST backend written in Liferay.
