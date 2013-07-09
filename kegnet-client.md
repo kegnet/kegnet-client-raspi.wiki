@@ -2,7 +2,9 @@
 
 kegnet-client is the KegNet client temperature and pour transmitter daemon.  
 
-There are 2 version; 
+## Versions
+
+There are 2 versions, in separate branches in GitHub:
 
 * master branch is the current, which uses REST and PKI and send data directly to KegNet servers
 * xively branch is older/alternate, which uses [Xively](https://xively.com) a 3rd party service provider
