@@ -31,7 +31,7 @@
 | sig
 | Signature
 | String
-| Signature of "id,temp,ts" in base64
+| Signature of "id,temp,ts" in base64 (SHA256withRSA)
 |}
 
 === POUR ===
@@ -76,5 +76,5 @@
 | sig
 | Signature
 | String
-| Signature of "id,pin,pulses,et,ts" in base64
+| Signature of "id,pin,pulses,et,ts" in base64 (SHA256withRSA)
 |}
