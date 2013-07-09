@@ -1,5 +1,14 @@
-[Raspberry Pi Software Install](wiki/Install) | [Pourd Software](wiki/pourd) | [KegNet Client Software](wiki/kegnet-client) | [Raspi Adapter Daughter Board Hardware](wiki/raspi-adapter) | [GPIO Pin Assignment](wiki/GPIO)
 ***
+
+* [Raspberry Pi Software Install](wiki/Install) 
+* [Pourd Software](wiki/pourd)
+* [KegNet Client Software](wiki/kegnet-client)
+* [KegNet Server REST API](wiki/rest-api)
+* [Raspi Adapter Daughter Board Hardware](wiki/raspi-adapter)
+* [GPIO Pin Assignment](wiki/GPIO)
+
+***
+
 # Overview of the KegNet Client #
 
 The KegNet client consists of a small, cheap, internet connected computer attached to a liquid flow meter and a temperature sensor.  This allows it to constantly track beer consumption and refrigerator temperature, which is then transmitted to the central KegNet servers for processing and display.
