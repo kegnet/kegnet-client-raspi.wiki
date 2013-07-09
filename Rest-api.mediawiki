@@ -21,7 +21,7 @@
 | temp
 | Temperature
 | Integer
-| Celsius temperature to 3 decimal places
+| Celsius temperature to 3 decimal places (fahrenheit = temp * .001 * 1.8 + 32)
 |-
 | ts
 | Timestamp
