@@ -1,13 +1,18 @@
 # kegnet-client
 
-kegnet-client is the KegNet client temperature and pour transmitter daemon.  The current kegnet-client uses [Xively](https://xively.com).  The older version signs the data and transmits to a custom REST backend written in Liferay.
+kegnet-client is the KegNet client temperature and pour transmitter daemon.  
+
+There are 2 version; 
+
+* master branch is the current, which uses REST and PKI and send data directly to KegNet servers
+* xively branch is older/alternate, which uses [Xively](https://xively.com) a 3rd party service provider
 
 ## Function
 
 * Reads temperature from W1 device
-* Transmits temperature at regular intervals
+* Transmits signed temperature at regular intervals (pings)
 * Monitors /usr/share/kegnet-client/spool for new .pour files
-* Transmits pour data
+* Transmits signed our data
 * Deletes .pour file upon successful transmission
 
 ## Code
@@ -15,7 +20,9 @@ kegnet-client is the KegNet client temperature and pour transmitter daemon.  The
 * Written in Python, code at pourd.py
 * Uses [ConfigParser](http://docs.python.org/2/library/configparser.html) to read configuration
 * Uses [Pyinotify](http://pyinotify.sourceforge.net/) to monitor directory for new files
-* Uses [xively-python](https://github.com/xively/xively-python) to transmit data to Xively
+* Uses [M2Crypto](http://chandlerproject.org/Projects/MeTooCrypto) to load private key and sign data
+* Uses [base64](http://docs.python.org/2/library/base64.html) to convert signature bytes to ascii
+* Uses [Requests](http://docs.python-requests.org/en/latest/) to communicate over HTTPS to KegNet servers
 * Uses [syslog](http://docs.python.org/2/library/syslog.html) library to write logs
 
 ## Operation
@@ -29,10 +36,11 @@ kegnet-client is the KegNet client temperature and pour transmitter daemon.  The
 
 ## Configuration
 
+* /usr/share/kegnet-client/conf/privkey.pem is the client's private key file
 * Reads configuration from /usr/share/kegnet-client/conf/client.conf
-* Conf file contains 2 parameters: feedId and apiKey
-* feedId is the device's assigned Xively feed id
-* apiKey is the device's assigned Xively key
+* /usr/share/kegnet-client/conf/client.conf contains 2 parameters: uuid and serviceBaseURL
+* uuid is the KegNet client's unique UUID, which identifies it to the KegNet servers
+* serviceBaseURL is the URL to the KegNet REST API
 
 ## Output
 
