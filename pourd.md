@@ -48,6 +48,6 @@ pourd is the KegNet client pour monitoring daemon
 ## Output ##
 
 * Writes valid pours to /usr/share/kegnet-client/spool
-* Each pour is written as a separate file named in the format <pin number><pour start time>.pour
-* The format of the .pour file is <pin number>,<pulse count>,<elapsed pour time in seconds>,<pour start time>
+* Each pour is written as a separate file named in the format pin numberpour start time.pour
+* The format of the .pour file is pin number,pulse count,elapsed pour time in seconds,pour start time
 * Logs using syslog to /var/log/user.log
