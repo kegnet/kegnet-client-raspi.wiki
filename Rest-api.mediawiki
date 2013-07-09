@@ -1,0 +1,34 @@
+== KegNet Server REST API ==
+
+{|
+| POST 
+| /rest/v1/ping
+| Reports client status and temperature
+|}
+** Parameters **
+{|
+! Parameter
+! Description
+! Data Type
+! Notes
+|-
+| id
+| Client UUID 
+| String
+| UUID form 8-4-4-4-12 for a total of 36 characters
+|-
+| temp
+| Temperature
+| Integer
+| Celsius temperature to 3 decimal places
+|-
+| ts
+| Timestamp
+| Integer
+| Unix time in seconds
+| -
+| sig
+| Signature
+| String
+| Signature of "id,temp,ts" in base64
+|}
