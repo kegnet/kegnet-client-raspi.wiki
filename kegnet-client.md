@@ -19,7 +19,7 @@ There are 2 versions, in separate branches in GitHub:
 
 ## Code
 
-* Written in Python, code at pourd.py
+* Written in Python, code at client.py
 * Uses [ConfigParser](http://docs.python.org/2/library/configparser.html) to read configuration
 * Uses [Pyinotify](http://pyinotify.sourceforge.net/) to monitor directory for new files
 * Uses [M2Crypto](http://chandlerproject.org/Projects/MeTooCrypto) to load private key and sign data
