@@ -40,7 +40,7 @@ pourd is the KegNet client pour monitoring daemon
 
 ## Configuration ##
 
-* Reads configuration from /usr/share/kegnet-client/conf/pourd#.conf (where # is the pin number), see <<file conf/pourd0.conf master>>
+* Reads configuration from /usr/share/kegnet-client/conf/pourd#.conf (where # is the pin number), see file conf/pourd0.conf
 * pourd#.conf contains 2 configuration parameters: pour_delay_ms and min_pour_pulses
 * pour_delay_ms (default 1000) is the number of milliseconds of no pulse activity to consider a pour complete - in other words there must be at least 1 second of no flow between pours or they will be grouped as the same pour
 * min_pour_pulses (default 200) is the minimum number of pulses that will be considered a real pour - this filters out random pulses causes by leakage, backflow, or foam buildup passing through the flow meter
