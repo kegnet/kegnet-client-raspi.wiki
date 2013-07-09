@@ -1,11 +1,12 @@
 == KegNet Server REST API ==
 
+=== PING ===
 {|
 | POST 
 | /rest/v1/ping
-| Reports client status and temperature
+| Report client status and temperature
 |}
-** Parameters **
+==== Parameters ====
 {|
 ! Parameter
 ! Description
@@ -26,9 +27,54 @@
 | Timestamp
 | Integer
 | Unix time in seconds
-| -
+|-
 | sig
 | Signature
 | String
 | Signature of "id,temp,ts" in base64
+|}
+
+=== POUR ===
+{|
+| POST 
+| /rest/v1/pour
+| Report a pour event
+|}
+==== Parameters ====
+{|
+! Parameter
+! Description
+! Data Type
+! Notes
+|-
+| id
+| Client UUID 
+| String
+| UUID form 8-4-4-4-12 for a total of 36 characters
+|-
+| pin
+| Flow meter pin
+| Integer
+| GPIO number of the flow meter that recorded the pour
+|-
+| pulses
+| Pulse count
+| Integer
+| Number of pulses recorded by the flow meter
+|-
+| et
+| Elapsed time
+| Integer
+| Duration of the pour in seconds
+|-
+|-
+| ts
+| Timestamp
+| Integer
+| Time the pour event occurred, as Unix time in seconds
+|-
+| sig
+| Signature
+| String
+| Signature of "id,pin,pulses,et,ts" in base64
 |}
