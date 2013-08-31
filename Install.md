@@ -25,8 +25,9 @@ pacman -Syu
 # install the following required packages
 pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw wicd
 
-# disable netcfg
-systemctl disable netcfg@ethernet-eth0
+# disable network managers
+systemctl disable netctl
+systemctl disable dhcpd
 
 # enable wicd
 systemctl enable wicd
