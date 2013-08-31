@@ -32,6 +32,9 @@ systemctl disable dhcpd
 # enable wicd
 systemctl enable wicd
 
+# disable standard ntpd
+systemctl disable ntpd
+
 # set openntpd to restart after a network connection to force a time synch
 echo 'systemctl restart openntpd&' > /etc/wicd/scripts/postconnect/openntpd
 chmod u+x /etc/wicd/scripts/postconnect/openntpd
