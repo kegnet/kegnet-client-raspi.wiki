@@ -32,7 +32,7 @@ systemctl disable netctl
 systemctl enable wicd
 
 # force a time synch after network is started up
-echo 'ntpd -g -q' > /etc/wicd/scripts/postconnect/ntpd
+echo 'systemctl restart ntpd' > /etc/wicd/scripts/postconnect/ntpd
 chmod u+x /etc/wicd/scripts/postconnect/ntpd
 
 # install the following python libraries
