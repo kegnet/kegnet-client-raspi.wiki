@@ -27,17 +27,13 @@ pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git i
 
 # disable network managers
 systemctl disable netctl
-systemctl disable dhcpd
 
 # enable wicd
 systemctl enable wicd
 
-# disable standard ntpd
-systemctl disable ntpd
-
-# set openntpd to restart after a network connection to force a time synch
-echo 'systemctl restart openntpd&' > /etc/wicd/scripts/postconnect/openntpd
-chmod u+x /etc/wicd/scripts/postconnect/openntpd
+# force a time synch after network is started up
+echo 'ntpd -g -q' > /etc/wicd/scripts/postconnect/ntpd
+chmod u+x /etc/wicd/scripts/postconnect/ntpd
 
 # install the following python libraries
 pip2 install M2Crypto requests pyinotify
