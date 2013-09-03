@@ -30,6 +30,7 @@ systemctl disable netctl
 
 # enable wicd
 systemctl enable wicd
+systemctl disable dhcpcd@eth0.service
 
 # force a time synch after network is started up
 echo 'ntpd -g -q' > /etc/wicd/scripts/postconnect/ntpd
