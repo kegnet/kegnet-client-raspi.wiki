@@ -2,7 +2,7 @@
 
 This will change once we have a make/make install script.
 
-** Based on Arch Linux ARM (archlinux-hf-2013-02-11) **
+** Based on Arch Linux ARM (archlinux-hf-2013-07-22) **
 
 This will not work on Raspbian or any distro other than Arch Linux!
 
@@ -12,11 +12,12 @@ This will not work on Raspbian or any distro other than Arch Linux!
 # set the hostname
 hostnamectl set-hostname kegnet-client
 
-# change the root password
+# change the root password (TODO: set different password for each install)
 passwd
 
 # initialize pacman and update the system
-pacman-key --init
+#pacman-key --init
+# key init takes a long time and seems to be unecessary
 pacman -Syu
 
 # there's no real need to adjust the timezone or locale, the KegNet server will 
@@ -31,10 +32,6 @@ systemctl disable dhcpcd
 
 # enable wicd
 systemctl enable wicd
-
-# force a time synch after network is started up
-echo 'systemctl restart ntpd' > /etc/wicd/scripts/postconnect/ntpd
-chmod u+x /etc/wicd/scripts/postconnect/ntpd
 
 # install the following python libraries
 pip2 install M2Crypto requests pyinotify
