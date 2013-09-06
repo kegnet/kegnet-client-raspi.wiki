@@ -27,6 +27,7 @@ pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git i
 
 # disable network managers
 systemctl disable netctl
+systemctl disable dhcpcd
 
 # enable wicd
 systemctl enable wicd
