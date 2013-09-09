@@ -34,6 +34,30 @@
 | Signature of "id,temp,ts" in base64 (SHA256withRSA)
 |}
 
+==== Response ====
+
+{|
+! Status
+! Description
+! Data Type
+! Notes
+|-
+| 2xx
+| Success
+| None
+| Message accepted
+|-
+| 4xx
+| Client Error
+| None
+| Client was unauthorized or sent an invalid message: do not resend message
+|-
+| 5xx
+| Server Error
+| None
+| Server was unable to process the message at this time: retry as appropriate
+|}
+
 === POUR ===
 {|
 | POST 
@@ -77,4 +101,28 @@
 | Signature
 | String
 | Signature of "id,pin,pulses,et,ts" in base64 (SHA256withRSA)
+|}
+
+==== Response ====
+
+{|
+! Status
+! Description
+! Data Type
+! Notes
+|-
+| 2xx
+| Success
+| None
+| Message accepted
+|-
+| 4xx
+| Client Error
+| None
+| Client was unauthorized or sent an invalid message: do not resend
+|-
+| 5xx
+| Server Error
+| None
+| Server was unable to process the message at this time: retry as appropriate
 |}
