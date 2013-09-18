@@ -47,6 +47,10 @@ network={
 	psk="<your wifi password>"
 }
 
+# configure the kernel modules for the w1 temperature sensor
+echo 'w1-gpio' >> /etc/modules-load.d/w1-therm.conf
+echo 'w1_therm' >> /etc/modules-load.d/w1-therm.conf
+
 # install the following python libraries
 pip2 install M2Crypto requests pyinotify
 
@@ -68,30 +72,16 @@ ln -s /usr/share/kegnet-client/service/kegnet-client.service /etc/systemd/system
 ln -s /usr/share/kegnet-client/service/pourd\@.service /etc/systemd/system/multi-user.target.wants/pourd@0.service
 ln -s /usr/share/kegnet-client/service/pourd\@.service /etc/systemd/system/multi-user.target.wants/pourd@3.service
 
-# configure the kernel modules for the w1 temperature sensor
-echo 'w1-gpio' >> /etc/modules-load.d/w1-therm.conf
-echo 'w1_therm' >> /etc/modules-load.d/w1-therm.conf
+# configure kegnet-client
+vi /usr/share/kegnet-client/client.conf
+uuid=<device uuid>
+
+vi /usr/share/kegnet-client/privkey.pem
+<paste in device private key>
 
 # finished, reboot, KegNet client should startup
 reboot
 
-# make sure the system clock is correct
-date
-
-# check logs for "kegnet" and "pourd"
-# verify ping is retrieving a temperature from the probe
-# test the flow meter
-tail -f /var/log/user.log
-
-# configure wifi (optional)
-wicd-curses
-
-# using the menus, arrow down to your Wifi and press RIGHT ARROW
-# >>> DO NOT PRESS ENTER ON YOUR WIFI, PRESS RIGHT ARROW <<<
-# Arrow down to "Automatically connect to this network" and press Enter to check the box
-# Arrow down to "Key" and enter your Wifi password
-# Press F10 to save it
-# Now you can press enter on the Wifi network to cause it to connect
-
-Note: wicd connects to only 1 network at a time, so if you connect to Wifi, it will disconnect ethernet automatically.
-```
+#
+# green indicator light on the daughter board should turn on after reboot, indicating successful connection to KegNet server
+#
