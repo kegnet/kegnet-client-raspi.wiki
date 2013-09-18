@@ -26,14 +26,22 @@ pacman -Syu
 # install the following required packages
 pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw
 
-# adjust for wifi
+# setup wifi
 systemctl disable dhcpcd@eth0
 systemctl enable dhcpcd
 systemctl enable wpa_supplicant
 
 vi /etc/systemd/system/multi-user.target.wants/wpa_supplicant.service
+# edit line to:
+ExecStart=/usr/bin/wpa_supplicant -u -D wext -i wlan0 -c /etc/wpa_supplicant.conf
 
- ExecStart=/usr/bin/wpa_supplicant -u -D wext -i wlan0 -c /etc/wpa_supplicant.conf
+vi /etc/wpa_supplicant.conf
+# set contents to
+ctrl_interface=/var/run/wpa_supplicant
+network={
+        ssid="<your ssid>"
+	psk="<your wifi password>"
+}
 
 # install the following python libraries
 pip2 install M2Crypto requests pyinotify
