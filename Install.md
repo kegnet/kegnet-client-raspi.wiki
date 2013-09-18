@@ -23,8 +23,12 @@ pacman -Syu
 # there's no real need to adjust the timezone or locale, the KegNet server will 
 # present the data appropriately
 
-# install the following required packages
-pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw
+# install the following packages
+pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw syslog-ng
+
+# enable syslog
+systemctl enable syslog-ng
+systemctl start syslog-ng
 
 # setup wifi
 systemctl disable dhcpcd@eth0
@@ -36,7 +40,7 @@ vi /etc/systemd/system/multi-user.target.wants/wpa_supplicant.service
 ExecStart=/usr/bin/wpa_supplicant -u -D wext -i wlan0 -c /etc/wpa_supplicant.conf
 
 vi /etc/wpa_supplicant.conf
-# set contents to
+# set contents to:
 ctrl_interface=/var/run/wpa_supplicant
 network={
         ssid="<your ssid>"
