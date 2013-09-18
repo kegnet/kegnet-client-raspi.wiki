@@ -24,14 +24,16 @@ pacman -Syu
 # present the data appropriately
 
 # install the following required packages
-pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw wicd
+pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw
 
-# disable network managers
-systemctl disable netctl
-systemctl disable dhcpcd
+# adjust for wifi
+systemctl disable dhcpcd@eth0
+systemctl enable dhcpcd
+systemctl enable wpa_supplicant
 
-# enable wicd
-systemctl enable wicd
+vi /etc/systemd/system/multi-user.target.wants/wpa_supplicant.service
+
+ ExecStart=/usr/bin/wpa_supplicant -u -D wext -i wlan0 -c /etc/wpa_supplicant.conf
 
 # install the following python libraries
 pip2 install M2Crypto requests pyinotify
