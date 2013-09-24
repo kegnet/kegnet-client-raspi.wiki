@@ -24,7 +24,7 @@ pacman -Syu
 # present the data appropriately
 
 # install the following packages
-pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw wireless_tools  syslog-ng
+pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw wireless_tools syslog-ng
 
 # enable syslog
 systemctl enable syslog-ng
