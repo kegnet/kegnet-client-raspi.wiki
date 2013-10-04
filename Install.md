@@ -24,13 +24,23 @@ pacman -Syu
 # present the data appropriately
 
 # install the following packages
-pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw wireless_tools syslog-ng
+pacman -S python2 python2-pip sudo gcc make automake glib2 pkg-config swig git iw wireless_tools syslog-ng apache php php-apache
 
 # enable syslog
 systemctl enable syslog-ng
 systemctl start syslog-ng
 
-# setup wifi
+# setup Apache and PHP
+echo "LoadModule php5_module modules/libphp5.so" >> /etc/httpd/conf/httpd.conf
+echo "Include conf/extra/php5_module.conf" >> /etc/httpd/conf/httpd.conf
+echo "application/x-httpd-php php php5" >> /etc/httpd/conf/mime.types
+rmdir /srv/http
+ln -s /usr/share/kegnet-client/http /srv/http
+
+# enable apache
+systemctl enable httpd
+
+# setup networking
 systemctl disable dhcpcd@eth0
 systemctl enable dhcpcd
 systemctl enable wpa_supplicant
