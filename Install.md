@@ -54,14 +54,6 @@ vi /etc/systemd/system/multi-user.target.wants/wpa_supplicant.service
 # edit line to:
 ExecStart=/usr/bin/wpa_supplicant -u -D wext -i wlan0 -c /etc/wpa_supplicant.conf
 
-vi /etc/wpa_supplicant.conf
-# set contents to:
-ctrl_interface=/var/run/wpa_supplicant
-network={
-        ssid="<your ssid>"
-	psk="<your wifi password>"
-}
-
 # configure the kernel modules for the w1 temperature sensor
 echo 'w1-gpio' >> /etc/modules-load.d/w1-therm.conf
 echo 'w1_therm' >> /etc/modules-load.d/w1-therm.conf
@@ -100,3 +92,5 @@ reboot
 #
 # green indicator light on the daughter board should turn on after reboot, indicating successful connection to KegNet server
 #
+
+# browse to device's IP to setup WiFi
