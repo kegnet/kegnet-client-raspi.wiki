@@ -37,10 +37,15 @@ echo "application/x-httpd-php php php5" >> /etc/httpd/conf/mime.types
 rmdir /srv/http
 ln -s /usr/share/kegnet-client/http /srv/http
 
+# setup sudo access
+echo "http ALL=(root) NOPASSWD: /usr/bin/iwlist" >> /etc/sudoers
+echo "http ALL=(root) NOPASSWD: /usr/bin/iwconfig" >> /etc/sudoers
+echo "http ALL=(root) NOPASSWD: /usr/share/kegnet-client/scripts/wificonfig" >> /etc/sudoers
+
 # enable apache
 systemctl enable httpd
 
-# setup networking
+# setup wifi
 systemctl disable dhcpcd@eth0
 systemctl enable dhcpcd
 systemctl enable wpa_supplicant
