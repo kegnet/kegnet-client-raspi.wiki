@@ -80,10 +80,10 @@ ln -s /usr/share/kegnet-client/service/pourd\@.service /etc/systemd/system/multi
 ln -s /usr/share/kegnet-client/service/pourd\@.service /etc/systemd/system/multi-user.target.wants/pourd@3.service
 
 # configure kegnet-client
-vi /usr/share/kegnet-client/client.conf
+vi /usr/share/kegnet-client/conf/client.conf
 uuid=<device uuid>
 
-vi /usr/share/kegnet-client/privkey.pem
+vi /usr/share/kegnet-client/conf/privkey.pem
 <paste in device private key>
 
 # finished, reboot, KegNet client should startup
