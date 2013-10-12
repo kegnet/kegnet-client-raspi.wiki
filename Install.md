@@ -10,7 +10,7 @@ This will not work on Raspbian or any distro other than Arch Linux!
 #!sh
 
 # set the hostname
-hostnamectl set-hostname kegnet-client
+hostnamectl set-hostname kegnet
 
 # change the root password (TODO: set different password for each install)
 passwd
