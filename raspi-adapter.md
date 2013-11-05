@@ -7,10 +7,9 @@ The current version is R3, which includes ports for 1 temperature sensor and 2 f
 ## Images ##
 
 * [PCB Drawing](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-board-r3.png)
-* [Board Image Top](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-board-r3-top.JPG)
-* [Board Image Bottom](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-board-r3-bottom.jpg)
+* [Board Top](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-board-r3-top.JPG)
+* [Board Bottom](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-board-r3-bottom.jpg)
 * [Circuit diagram](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-r3.sch.png)
-* [With Raspi and cables](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-kit-r3.jpg)
 
 ## Design ##
 
