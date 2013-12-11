@@ -38,8 +38,8 @@ rmdir /srv/http
 ln -s /usr/share/kegnet-client/http /srv/http
 
 # setup sudo access
+echo "http ALL=(root) NOPASSWD: /usr/bin/ip" >> /etc/sudoers
 echo "http ALL=(root) NOPASSWD: /usr/bin/iwlist" >> /etc/sudoers
-echo "http ALL=(root) NOPASSWD: /usr/bin/iwconfig" >> /etc/sudoers
 echo "http ALL=(root) NOPASSWD: /usr/share/kegnet-client/scripts/wificonfig" >> /etc/sudoers
 
 # enable apache
