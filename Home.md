@@ -13,6 +13,8 @@
 
 The KegNet client consists of a small, cheap, internet connected computer attached to a liquid flow meter and a temperature sensor.  This allows it to constantly track beer consumption and refrigerator temperature, which is then transmitted to the central KegNet servers for processing and display.
 
+The main Kegnet website is [www.kegnetwork.com](http://www.kegnetwork.com)
+
 ## Images ##
 * [KegNet unit assembled](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-kit-r3.jpg)
 * [Flow Meter](https://github.com/kegnet/kegnet-client/blob/master/collateral/flow-meter.jpg)
