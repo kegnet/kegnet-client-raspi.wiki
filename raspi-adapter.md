@@ -30,34 +30,3 @@ The current version is R3, which includes ports for 1 temperature sensor and 2 f
 * There is also 0.1uF capacitor
 * Components were sourced from [Digikey](http://www.digikey.com/) and [Newark](http://www.newark.com/)
 
-## Manufacturing
-
-* ExpressPCB, but we'll need a lower-cost vendor in the future
-
-<pre>
-ExpressPCB
-PO Box 22956
-Santa Barbara, CA 93121-2956
-support@expresspcb.com
-</pre>
- 
-<pre>
-Date:   3/11/2013 1:15:04 PM (PST)
-Order:  FFMK-6292-T
-Type:   Standard Service
-Order:  4 printed circuit boards and shipping 83.06
-</pre>
-
-<pre>
-Date:   3/19/2013 11:15:06 AM (PST)
-Order:  CNPJ-6300-P
-Type:   Standard Service
-Order:  10 printed circuit boards and shipping $101.79
-</pre>
-
-<pre>
-Date:	9/21/2013 10:15:03 AM (PST)
-Order:	JUBB-6486-H
-Type:	Standard Service
-Order:	10 printed circuit boards and shipping $101.79
-</pre>
