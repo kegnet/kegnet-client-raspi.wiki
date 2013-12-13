@@ -115,5 +115,3 @@ reboot
 #
 # green indicator light on the daughter board should turn on after reboot, indicating successful connection to KegNet server
 #
-
-# browse to device's IP to setup WiFi
