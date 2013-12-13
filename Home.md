@@ -35,7 +35,7 @@ The KegNet client consists of a small, cheap, internet connected computer attach
 
 ## Operating System ##
 
-* [ArchLinux ARM](http://archlinuxarm.org/) - Download from [raspberrypi.org/downloads](http://www.raspberrypi.org/downloads)
+* [ArchLinux ARM](http://archlinuxarm.org/) - Download from [archlinuxarm.org](http://archlinuxarm.org/platforms/armv6/raspberry-pi)
 
 ## Custom Software Components (This repository) ##
 
