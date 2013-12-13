@@ -3,7 +3,7 @@
 * [Raspberry Pi Software Install](wiki/Install) 
 * [Pourd Software](wiki/pourd)
 * [KegNet Client Software](wiki/kegnet-client)
-* [KegNet Server REST API](wiki/rest-api)
+* [KegNet Server REST API](wiki/rest-api-v2)
 * [Raspi Adapter Daughter Board Hardware](wiki/raspi-adapter)
 * [GPIO Pin Assignment](wiki/GPIO)
 
