@@ -51,8 +51,31 @@ systemctl enable dhcpcd
 systemctl enable wpa_supplicant
 
 vi /etc/systemd/system/multi-user.target.wants/wpa_supplicant.service
-# edit line to:
+# edit the ExecStart line to this:
 ExecStart=/usr/bin/wpa_supplicant -u -D wext -i wlan0 -c /etc/wpa_supplicant.conf
+
+# make sure time get synched (no clock on a RasPi!)
+vi /usr/lib/dhcpcd/dhcpcd-hooks/40-ntpd
+# paste in the following between the ---
+---
+# Set time
+
+set_time()
+{
+ 	/usr/bin/ntpd -gq
+}
+
+if $if_up; then
+ 	set_time
+fi
+---
+
+vi /etc/cron.daily/ntpd
+# paste in the following between the ---
+---
+#!/bin/sh
+/usr/bin/ntpd -gq
+---
 
 # configure the kernel modules for the w1 temperature sensor
 echo 'w1-gpio' >> /etc/modules-load.d/w1-therm.conf
