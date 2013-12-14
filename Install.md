@@ -54,7 +54,7 @@ systemctl enable wpa_supplicant
 
 vi /etc/systemd/system/multi-user.target.wants/wpa_supplicant.service
 # edit the ExecStart line to this:
-ExecStart=/usr/bin/wpa_supplicant -u -D wext -i wlan0 -c /etc/wpa_supplicant.conf
+ExecStart=/usr/bin/wpa_supplicant -u -D wext -i wlan0 -c /etc/wpa_supplicant.conf -d
 
 # make sure time get synched (no clock on a RasPi!)
 vi /usr/lib/dhcpcd/dhcpcd-hooks/40-ntpd
