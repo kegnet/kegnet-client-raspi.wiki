@@ -3,7 +3,7 @@
 === PING ===
 {|
 | POST 
-| /rest/v1/ping
+| /rest/v2/ping
 | Report client status and temperature
 |}
 ==== Parameters ====
@@ -61,7 +61,7 @@
 === POUR ===
 {|
 | POST 
-| /rest/v1/pour
+| /rest/v2/pour
 | Report a pour event
 |}
 ==== Parameters ====
