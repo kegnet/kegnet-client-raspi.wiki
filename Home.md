@@ -17,7 +17,7 @@ The main KegNet website is [www.kegnetwork.com](http://www.kegnetwork.com)
 
 ## Images ##
 ![](https://raw.githubusercontent.com/kegnet/kegnet-client-raspi/master/collateral/kegnet-raspi-kit-r3.jpg)
-![](https://raw.githubusercontent.com/kegnet/kegnet-client-raspi/master/collateral/kegnet-meter.jpg)
+![](https://raw.githubusercontent.com/kegnet/kegnet-client-raspi/master/collateral/flow-meter.jpg)
 ![](https://raw.githubusercontent.com/kegnet/kegnet-client-raspi/master/collateral/kegnet-raspi-board-r3-bottom.jpg)
 
 * [KegNet unit assembled](https://github.com/kegnet/kegnet-client/blob/master/collateral/kegnet-raspi-kit-r3.jpg)
